@@ -180,9 +180,16 @@ const episodes = [
     spotify: 'https://open.spotify.com/show/033GThtixDop3Eiz8R932n'
   },
   {
-    title: 'Folge 18',
-    description: 'Coming Soon 🎙️',
+    title: 'Folge 18 (ÖR): FBA & UA',
+    shortDescription: 'Folge 18 – Der öffentlich-rechtliche Unterlassungsanspruch und Folgenbeseitigungsanspruch\nWas passiert, wenn der Staat rechtswidrig in die Rechte eines Bürgers eingreift? Welche Möglichkeiten hat der Bürger, staatliches Handeln zu unterbinden oder dessen Folgen rückgängig zu machen?\nIn dieser Folge von „Abwegig, aber vertretbar“ beschäftigen wir uns mit zwei examensrelevanten Ansprüchen des allgemeinen Verwaltungsrechts:\n- Rechtsgrundlagen und dogmatische Herleitung beider Ansprüche\n- Anspruchsvoraussetzungen und Rechtsfolgen\n- Abgrenzung zwischen Unterlassungs- und Folgenbeseitigungsanspruch\n- Prozessuale Durchsetzung und statthafte Klageart\n- Typische Klausurprobleme und Prüfungsaufbau',
+    description: 'Folge 18 – Der öffentlich-rechtliche Unterlassungsanspruch und Folgenbeseitigungsanspruch\nWas passiert, wenn der Staat rechtswidrig in die Rechte eines Bürgers eingreift? Welche Möglichkeiten hat der Bürger, staatliches Handeln zu unterbinden oder dessen Folgen rückgängig zu machen?\nIn dieser Folge von „Abwegig, aber vertretbar“ beschäftigen wir uns mit zwei examensrelevanten Ansprüchen des allgemeinen Verwaltungsrechts:\n- Rechtsgrundlagen und dogmatische Herleitung beider Ansprüche\n- Anspruchsvoraussetzungen und Rechtsfolgen\n- Abgrenzung zwischen Unterlassungs- und Folgenbeseitigungsanspruch\n- Prozessuale Durchsetzung und statthafte Klageart\n- Typische Klausurprobleme und Prüfungsaufbau\nDabei erklären wir anhand von Beispielen, wann der Bürger die Unterlassung staatlichen Handelns und wann er die Wiederherstellung des ursprünglichen rechtmäßigen Zustands verlangen kann.\nWie immer praxisnah, verständlich und examensorientiert.\n🎙️ Abwegig, aber vertretbar – Dein Podcast fürs Jurastudium und Staatsexamen.',
     image: 'images/episode-18.jpg',
+    spotify: 'https://open.spotify.com/show/033GThtixDop3Eiz8R932n'
+  },
+  {
+    title: 'Folge 19',
+    description: 'Coming Soon 🎙️',
+    image: 'images/episode-19.jpg',
     spotify: null,
     comingSoon: true
   }
