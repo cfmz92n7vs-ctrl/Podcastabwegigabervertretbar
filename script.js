@@ -187,9 +187,15 @@ const episodes = [
     spotify: 'https://open.spotify.com/show/033GThtixDop3Eiz8R932n'
   },
   {
-    title: 'Folge 19',
-    description: 'Coming Soon 🎙️',
+    title: 'Folge 19 (ZR): Die Kohl-Protokolle',
+    description: '🎙️ Folge 19 – Die Kohl-Protokolle: Der Schatz von Oggersheim\n630 Stunden vertrauliche Gespräche, ein ehemaliger Bundeskanzler und ein Bestseller, der niemals hätte erscheinen sollen. Doch wem steht eigentlich der Gewinn aus einer vertragswidrigen Veröffentlichung zu?\nIn dieser Folge von „Abwegig, aber vertretbar“ nehmen wir das brandaktuelle BGH-Urteil vom 23.04.2026 (I ZR 41/24) auseinander. Eine Entscheidung, die einmal quer durch das Zivilrecht führt und enormes Examenspotenzial besitzt.',
     image: 'images/episode-19.jpg',
+    spotify: 'https://open.spotify.com/episode/1VHnaThRcUCW43BGcZx7Fy'
+  },
+  {
+    title: 'Folge 20 (StrR): Ziegenhaare, Radfahrer und die Probleme um die Obj. Zurechnung',
+    description: 'Coming Soon 🎙️',
+    image: 'images/episode-20.jpg',
     spotify: null,
     comingSoon: true
   }
