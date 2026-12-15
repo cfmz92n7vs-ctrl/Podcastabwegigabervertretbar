@@ -195,7 +195,8 @@ const episodes = [
   },
   {
     title: 'Folge 20 (StrR): Ziegenhaare, Radfahrer und die Probleme um die Obj. Zurechnung',
-    description: 'Coming Soon 🎙️',
+    shortDescription: 'Folge 20 – Radfahrerfall & Ziegenhaarfall: Risiko erhöht, Schuld bewiesen?\nEin Lkw überholt einen Radfahrer mit zu geringem Sicherheitsabstand. Ein Fabrikinhaber lässt seine Mitarbeiter mit nicht desinfizierten Ziegenhaaren arbeiten. In beiden Fällen sterben Menschen. Doch was, wenn der Tod auch bei rechtmäßigem Verhalten eingetreten wäre?',
+    description: 'Folge 20 – Radfahrerfall & Ziegenhaarfall: Risiko erhöht, Schuld bewiesen?\nEin Lkw überholt einen Radfahrer mit zu geringem Sicherheitsabstand. Ein Fabrikinhaber lässt seine Mitarbeiter mit nicht desinfizierten Ziegenhaaren arbeiten. In beiden Fällen sterben Menschen. Doch was, wenn der Tod auch bei rechtmäßigem Verhalten eingetreten wäre?\nIn dieser Folge von „Abwegig, aber vertretbar“ beschäftigen wir uns mit zwei absoluten Klassikern des Strafrechts und einem der wichtigsten Streitstände der objektiven Zurechnung: dem Pflichtwidrigkeitszusammenhang.\nDabei diskutieren wir die Risikoerhöhungslehre, die herrschende Vermeidbarkeitstheorie und die Bedeutung des Grundsatzes in dubio pro reo. Genügt es für eine Strafbarkeit, das Risiko eines Erfolgseintritts erhöht zu haben, oder muss die Vermeidbarkeit des Erfolgs nachgewiesen werden?\nZwei Fälle, ein dogmatisches Kernproblem und jede Menge Diskussionsstoff – examensrelevant, verständlich und wie immer mit der nötigen Portion juristischen Wahnsinns.\n🎙️ Reinhören, mitdenken und selbst entscheiden, was noch vertretbar ist.',
     image: 'images/episode-20.jpg',
     spotify: null,
     comingSoon: true
